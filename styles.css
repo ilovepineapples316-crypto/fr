@@ -1,0 +1,300 @@
+body{
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    background-color: hsl(0, 3%, 93%);
+}
+.div1 img{
+    width: 1919px;
+    height: 500px;
+}
+.text{
+    position: relative;
+}
+
+.p1{
+    color: rgb(255, 255, 255);
+position: absolute;
+    top: -500px;
+    left: 230px;
+    font-size: 40px;
+    width: 300px;
+}
+.p2{
+    position: absolute;
+    top: -460px;
+    color: rgb(248, 245, 245);
+    font-weight: bold;
+    font-size: 20px;
+    left: 1400px;
+}
+
+.p3{
+    position: absolute;
+    top: -460px;
+    color: rgb(248, 245, 245);
+    font-weight: bold;
+    font-size: 20px;
+    left: 1500px;
+}
+.p4{
+    position: absolute;
+    top: -460px;
+    color: rgb(248, 245, 245);
+    font-weight: bold;
+    font-size: 20px;
+    left: 1620px;
+}
+.box{
+    background-color: white;
+    width: 720px;
+    height: 250px;
+    position: relative;
+    left: 570px;
+    top: -120px;
+    border-radius: 8px;
+}
+.boximage{
+    position: absolute;
+    top: -25px;
+    left: 335px;
+}
+.h1{
+    position: absolute;
+    top: 35px;
+    left: 147px;
+    font-size: 28px;
+}
+.p5{
+    position: absolute;
+    top: 75px;
+    left: 120px;
+    font-size: 17px;
+    color: gray;
+}
+.btn1{
+    position: absolute;
+    background-color: hsl(176, 50%, 47%);
+    color: white;
+    width: 170px;
+    border-radius: 25px;
+    height: 45px;
+    border: none;
+    top: 155px;
+    font-size: 15px;
+    left: 80px;
+}
+.btn2{
+    height: 40px;
+    width: 200px;
+}
+
+.bookmark{
+    position: absolute;
+    top: 150px;
+    background-color: rgb(228, 223, 223);
+    width: 180px;
+    border-radius: 35px;
+    border: none;
+    height: 55px;
+    left: 460px;
+}
+.p6{
+    color: rgb(73, 71, 71);
+    position: absolute;
+    top: -1px;
+    left: 70px;
+    font-size: 19px;
+    font-weight: bold;
+}
+.box1{
+    position: relative;
+    background-color: white;
+    width: 720px;
+    height: 200px;
+    left: 570px;
+    top: -105px;
+    border-radius: 8px;
+}
+
+.p7{
+    position: absolute;
+    font-weight: bold;
+    font-size: 35px;
+    left: 80px;
+}
+.p8{
+    position: absolute;
+    top: 60px;
+    left: 80px;
+    color: gray;
+}
+.line{
+    position: absolute;
+    left: 270px;
+    height: 70px;
+    border: 1px solid gray;
+    width: 0;
+    top: 15px;
+}
+.p9{
+    position: absolute;
+    font-weight: bold;
+    font-size: 35px;
+    left: 320px;
+}
+.p10{
+    position: absolute;
+    top: 60px;
+    left: 320px;
+    color: gray;
+}
+.line1{
+    position: absolute;
+    left: 450px;
+    height: 70px;
+    border: 1px solid gray;
+    width: 0;
+    top: 15px;
+}
+.p11{
+    position: absolute;
+    font-weight: bold;
+    font-size: 35px;
+    left: 530px;
+}
+.p12{
+    position: absolute;
+    top: 60px;
+    left: 530px;
+    color: gray;
+}
+.btncolor{
+    background-color: hsl(176, 50%, 47%);
+    height: 15px;
+    border: none;
+    border-radius: 8px;
+    position: absolute;
+    top: 130px;
+    left: 30px;
+    width: 550px;
+}
+.btnwhite{
+    position: absolute;
+    height: 15px;
+    border: none;
+    border-radius: 8px;
+    top: 130px;
+    left: 528.5px;
+    background-color: hsl(0, 1%, 83%);
+    width: 190px;
+}
+.box2{
+    position: relative;
+    background-color: white;
+    width: 720px;
+    height: 1100px;
+    left: 570px;
+    top: -90px;
+    border-radius: 8px;
+}
+.p13{
+    position: absolute;
+    font-weight: bolder;
+    left: 35px;
+    font-size: 25px;
+}
+.p14{
+    position: absolute;
+    left: 35px;
+    top: 55px;
+    color: gray;
+    font-size: 18px;
+}
+.p15{
+    position: absolute;
+    left: 35px;
+    top: 155px;
+    color: gray;
+    font-size: 18px;
+}
+
+.littlebox1{
+    position: relative;
+    background-color: hsl(0, 0%, 100%);
+    height: 180px;
+    width: 620px;
+    top: 270px;
+    left: 35px;
+    border: 1px solid rgba(0, 0, 0, 0.438);
+    padding: 15px;
+}
+
+.p16{
+    position: absolute;
+    color: hsl(176, 72%, 28%);
+    top: 25px;
+    left: 500px;
+}
+
+.p17{
+    color: gray;
+    font-size: 17px;
+}
+.green{
+    background-color: hsl(176, 50%, 47%);
+    height: 45px;
+    border: none;
+    border-radius: 25px;
+    position: absolute;
+    top: 130px;
+    left: 430px;
+    width: 150px;
+    color: white;
+
+}
+
+.p18{
+    color: black;
+    font-weight: bolder;
+    font-size: 30px;
+}
+span{
+    color: grey;
+    font-size: 20px;
+}
+
+.littlebox2{
+    position: relative;
+    background-color: hsl(0, 0%, 100%);
+    height: 180px;
+    width: 620px;
+    top: 330px;
+    left: 35px;
+    border: 1px solid rgba(0, 0, 0, 0.438);
+    padding: 15px;
+}
+
+.littlebox3{
+    position: relative;
+    background-color: hsl(0, 0%, 100%);
+    height: 180px;
+    width: 620px;
+    top: 375px;
+    left: 35px;
+    border: 1px solid rgba(0, 0, 0, 0.438);
+    padding: 15px;
+}
+
+.green1{
+    background-color: hsl(0, 0%, 0%);
+    height: 45px;
+    border: none;
+    border-radius: 25px;
+    position: absolute;
+    top: 150px;
+    left: 430px;
+    width: 150px;
+    color: white;
+
+}
